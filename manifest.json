@@ -1,0 +1,16 @@
+{
+  "name": "Шахматы Онлайн",
+  "short_name": "Шахматы",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1c20",
+  "theme_color": "#1a1c20",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
